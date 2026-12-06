@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Project: BearFuel | Marco Ni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Martian+Mono:wdth,wght@75..112.5,300..700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body data-page="ai">
+<div class="shell">
+  <nav id="site-nav" aria-label="Portfolio pages"></nav>
+  <main class="content">
+    <header id="page-header" data-title="AI Project: BearFuel"></header>
+
+    <article class="prose">
+      <p>I used AI to develop BearFuel, a calorie-tracking website that makes it easier for WashU students to track what they eat on campus. By using AI to collect nutritional information from university dining websites, I was able to bring scattered information into a single application.</p>
+
+      <h2>The Problem</h2>
+      <p>As a WashU student who tracks my calorie and protein intake, I found it inconvenient to look up the nutritional information for everything I ate on campus. The information was available online, but it was scattered across different dining websites. Traditional calorie-tracking apps were also not particularly useful for meals specific to WashU.</p>
+      <p>I wanted to see if I could build a website that brought this information together without having to manually collect the nutritional data for every food item.</p>
+
+      <h2>My Approach to AI</h2>
+      <p>I used AI primarily to help develop the web scraping scripts. I asked it to retrieve nutritional information from the different dining websites and organize the results into a consistent format that could be stored in a database.</p>
+      <p>Since the information came from different sources, I had to consider how the collected data would fit together within the application. I set up a Supabase database and determined how the application would use that information. I also used AI to assist with writing the code for the website itself.</p>
+      <p>While AI handled much of the actual coding, I was responsible for deciding what the application needed to accomplish and how the different parts would work together.</p>
+
+      <h2>The Impact</h2>
+      <p>Without AI, the amount of time required to collect the nutritional information and develop the website would have made this project much more difficult for me to complete. Using AI allowed me to spend more time thinking about the application from the perspective of someone who would actually use it.</p>
+      <p>This project also made me realize that building useful software does not always require writing every line of code yourself. However, relying on AI makes it especially important to check the information it produces. For an application like BearFuel, inaccurate nutritional data would defeat the purpose of the entire product.</p>
+    </article>
+
+    <h2>AI Task Canvas</h2>
+    <div class="canvas">
+      <div class="canvas-cell"><h3>Role / Persona</h3><p>Act as a full-stack software developer with experience in web scraping and database management.</p></div><div class="canvas-cell"><h3>Task</h3><p>Develop a script that extracts nutritional information from WashU's dining websites and organizes it into a consistent format.</p></div><div class="canvas-cell"><h3>Purpose</h3><p>Automate the collection of nutritional information for BearFuel so students can easily track their calorie and protein intake without searching through multiple websites.</p></div><div class="canvas-cell"><h3>Audience</h3><p>Myself as the developer, with WashU students who track their nutritional intake as the end users.</p></div><div class="canvas-cell"><h3>Context</h3><p>WashU's dining nutrition information is scattered across different websites. I am developing a calorie-tracking application specifically for WashU students and using Supabase to store the nutritional data. Students want a convenient way to track their food without manually entering nutritional information.</p></div><div class="canvas-cell"><h3>Constraints</h3><p>Use information from official dining sources. Do not estimate or invent missing nutritional values. Flag incomplete data and keep the code compatible with the existing database.</p></div><div class="canvas-cell"><h3>Output</h3><p>A functional web scraping script and structured nutritional data that can be imported into Supabase.</p></div>
+    </div>
+
+    <h2>Final Deliverable</h2>
+    <div class="deliverable-head">
+      <img src="assets/img/bearfuel-logo.png" alt="" width="64" height="64">
+      <div>
+        <p class="deliverable-name">BearFuel</p>
+        <p class="deliverable-url">bearfuel.site</p>
+      </div>
+      <a class="btn" href="https://www.bearfuel.site/" target="_blank" rel="noopener">Visit BearFuel
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
+    </div>
+    <div class="phones">
+      <img src="assets/img/bearfuel-today.jpg" alt="BearFuel Today screen: calories logged, protein, carbs and fat, and buttons to add breakfast, lunch, dinner and snacks" width="554" height="1200" loading="lazy">
+      <img src="assets/img/bearfuel-discover.jpg" alt="BearFuel Discover Foods screen ranking WashU dining foods by protein per 100 calories" width="554" height="1200" loading="lazy">
+    </div>
+    <nav id="pager" aria-label="Previous and next page"></nav>
+    <footer id="site-footer"></footer>
+  </main>
+</div>
+</body>
+</html>
